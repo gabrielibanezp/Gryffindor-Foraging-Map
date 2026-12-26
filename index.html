@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gryffindor Foraging Map — Rute Leech &amp; Egg</title>
+  <meta name="description" content="Rute ngumpulin Leech dan Egg buat anak-anak Gryffindor." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+</head>
+<body>
+  <header class="topbar">
+    <img class="crest" src="assets/gryffindor-crest.png" alt="Lambang Gryffindor" />
+    <div>
+      <h1>Gryffindor Foraging Map</h1>
+      <p class="tagline">Rute ngumpulin Leech &amp; Egg</p>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="panel" id="panel">
+      <nav class="tabs" id="tabs" role="tablist"></nav>
+
+      <section class="route-info">
+        <p class="summary" id="summary"></p>
+        <div class="progress">
+          <div class="progress-bar"><span id="progress-fill"></span></div>
+          <span id="progress-text">0/0</span>
+        </div>
+      </section>
+
+      <ol class="steps" id="steps"></ol>
+
+      <section class="bonus-card">
+        <img src="assets/icon-lacewing.png" alt="Lacewing Flies" />
+        <div>
+          <h2>Bonus: Lacewing Flies</h2>
+          <p>Nggak perlu rute terpisah — tinggal ambil sekalian pas jalanin rute Leech &amp; Egg. Selalu ada mulu di rumput nyala sepanjang rute ini.</p>
+        </div>
+      </section>
+
+      <section class="controls">
+        <label class="switch">
+          <input type="checkbox" id="show-all" />
+          <span>Tampilin semua rute sekaligus</span>
+        </label>
+        <label class="switch">
+          <input type="checkbox" id="show-original" />
+          <span>Pakai gambar peta asli</span>
+        </label>
+        <button class="btn-reset" id="reset">Reset checklist</button>
+      </section>
+
+      <footer class="credits">
+        Floo bebas asal di area kastil. Klik langkah buat lompat ke titiknya di peta,
+        centang kalau udah lewat. Progress kesimpen otomatis di browser lo.
+      </footer>
+    </aside>
+
+    <section class="map-wrap">
+      <div id="map"></div>
+      <div class="legend" id="legend"></div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
+
