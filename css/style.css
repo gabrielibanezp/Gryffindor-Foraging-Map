@@ -47,6 +47,27 @@ html, body {
   text-shadow: 0 2px 0 rgba(0,0,0,.4);
 }
 .tagline { margin: 0; color: #f6dcb0; font-style: italic; }
+.author-credit {
+  margin-left: auto;
+  text-align: right;
+  line-height: 1.2;
+  flex-shrink: 0;
+}
+.author-label {
+  display: block;
+  font-size: .85rem;
+  font-style: italic;
+  color: #f6dcb0;
+}
+.author-name {
+  display: block;
+  font-family: "Cinzel", serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: .6px;
+  color: var(--gold-2);
+  text-shadow: 0 2px 0 rgba(0,0,0,.4);
+}
 
 /* ---------- layout ---------- */
 .layout {
@@ -257,9 +278,11 @@ html, body {
 
 /* ---------- mobile ---------- */
 @media (max-width: 800px) {
-  .topbar { padding: 8px 12px; }
+  .topbar { padding: 8px 12px; gap: 10px; }
   .topbar h1 { font-size: 1.15rem; }
   .crest { height: 44px; }
+  .author-label { font-size: .75rem; }
+  .author-name { font-size: .88rem; }
   .layout {
     grid-template-columns: 1fr;
     grid-template-rows: 55vh auto;
